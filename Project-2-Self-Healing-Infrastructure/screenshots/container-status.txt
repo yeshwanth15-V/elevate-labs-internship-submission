@@ -1,0 +1,6 @@
+NAME                         IMAGE                           COMMAND                  SERVICE         CREATED          STATUS          PORTS
+self-healing-alertmanager    prom/alertmanager:latest        "/bin/alertmanager -…"   alertmanager    23 minutes ago   Up 23 minutes   0.0.0.0:9093->9093/tcp, [::]:9093->9093/tcp
+self-healing-blackbox        prom/blackbox-exporter:latest   "/bin/blackbox_expor…"   blackbox        23 hours ago     Up 23 minutes   0.0.0.0:9115->9115/tcp, [::]:9115->9115/tcp
+self-healing-nginx           nginx:alpine                    "/docker-entrypoint.…"   nginx           23 hours ago     Up 21 minutes   0.0.0.0:8080->80/tcp, [::]:8080->80/tcp
+self-healing-node-exporter   prom/node-exporter:latest       "/bin/node_exporter"     node-exporter   23 hours ago     Up 23 minutes   0.0.0.0:9100->9100/tcp, [::]:9100->9100/tcp
+self-healing-prometheus      prom/prometheus:latest          "/bin/prometheus --c…"   prometheus      23 hours ago     Up 23 minutes   0.0.0.0:9090->9090/tcp, [::]:9090->9090/tcp

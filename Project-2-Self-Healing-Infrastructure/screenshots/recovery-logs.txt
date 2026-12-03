@@ -1,0 +1,34 @@
+2026-12-01 07:34:20,063 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.26.232.160:5000
+2026-12-01 07:34:20,063 - INFO - [33mPress CTRL+C to quit[0m
+2026-12-01 07:47:11,738 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.26.232.160:5000
+2026-12-01 07:47:11,738 - INFO - [33mPress CTRL+C to quit[0m
+2026-12-01 07:49:50,333 - INFO - 127.0.0.1 - - [01/Dec/2026 07:49:50] "GET /health HTTP/1.1" 200 -
+2026-12-01 07:50:22,418 - WARNING - High CPU detected. No automatic restart action configured.
+2026-12-01 07:50:22,420 - INFO - 127.0.0.1 - - [01/Dec/2026 07:50:22] "POST /alerts HTTP/1.1" 200 -
+2026-12-01 07:51:44,299 - INFO - 127.0.0.1 - - [01/Dec/2026 07:51:44] "GET /health HTTP/1.1" 200 -
+2026-12-01 07:54:32,473 - WARNING - High CPU detected. No automatic restart action configured.
+2026-12-01 07:54:32,475 - INFO - 127.0.0.1 - - [01/Dec/2026 07:54:32] "POST /alerts HTTP/1.1" 200 -
+2026-12-01 07:55:55,029 - WARNING - Recovery started for NginxDown
+2026-12-01 07:55:57,670 - INFO - Recovery completed for NginxDown
+2026-12-01 07:55:57,673 - INFO - 127.0.0.1 - - [01/Dec/2026 07:55:57] "POST /alerts HTTP/1.1" 200 -
+2026-12-01 07:56:24,913 - INFO - Alert resolved: NginxDown
+2026-12-01 07:56:24,915 - INFO - 127.0.0.1 - - [01/Dec/2026 07:56:24] "POST /alerts HTTP/1.1" 200 -
+2026-12-01 11:05:52,552 - INFO - Alert resolved: HighCPU
+2026-12-01 11:05:52,554 - INFO - 127.0.0.1 - - [01/Dec/2026 11:05:52] "POST /alerts HTTP/1.1" 200 -
+2026-12-02 05:40:02,356 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.26.232.160:5000
+2026-12-02 05:40:02,357 - INFO - [33mPress CTRL+C to quit[0m
+2026-12-02 05:40:14,340 - INFO - 127.0.0.1 - - [02/Dec/2026 05:40:14] "GET /health HTTP/1.1" 200 -
+2026-12-02 05:42:14,607 - WARNING - Recovery started for NginxDown
+2026-12-02 05:42:16,934 - INFO - Recovery completed for NginxDown
+2026-12-02 05:42:16,935 - INFO - 127.0.0.1 - - [02/Dec/2026 05:42:16] "POST /alerts HTTP/1.1" 200 -
+2026-12-02 05:42:44,841 - INFO - Alert resolved: NginxDown
+2026-12-02 05:42:44,842 - INFO - 127.0.0.1 - - [02/Dec/2026 05:42:44] "POST /alerts HTTP/1.1" 200 -

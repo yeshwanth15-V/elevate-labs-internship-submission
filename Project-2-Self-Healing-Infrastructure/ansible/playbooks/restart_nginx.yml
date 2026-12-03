@@ -1,0 +1,16 @@
+
+---
+- name: Recover NGINX service
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  tasks:
+    - name: Restart failed NGINX container
+      ansible.builtin.command:
+        cmd: docker restart self-healing-nginx
+      register: nginx_restart
+
+    - name: Display recovery result
+      ansible.builtin.debug:
+        msg: "NGINX container restarted successfully"
